@@ -12,7 +12,7 @@
     "fast-glob": "catalog:",
     "axios": "catalog:",
     "@n8n/eslint-plugin-community-nodes": "workspace:*",
-    "semver": "^7.5.4",
+    "semver": "^7.8.6",
     "tmp": "0.2.4"
   }
 }
